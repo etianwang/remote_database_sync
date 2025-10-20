@@ -11,8 +11,8 @@ import time
 DB_HOST = "pgm-gw8ffg06e16gfgcwho.pgsql.germany.rds.aliyuncs.com" 
 DB_PORT = "5432"
 DB_NAME = "postgres"
-DB_USER = "Honsen_Admin" 
-DB_PASSWORD = "!66778899HONSEN" 
+DB_USER = "YourUserName" 
+DB_PASSWORD = "YourPassWord" 
 CONNECT_TIMEOUT = 5
 
 
